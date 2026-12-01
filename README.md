@@ -1,18 +1,11 @@
 # 💫 About Me:
 
-🌱 I’m currently learning about Fullstack web development. <br> I have experience with the following frameworks: <br> 
-<ul>
-  <li>Django</li>
-  <li>Fastapi</li>
-  <li>React.js</li>
-</ul>
-And am interested in learning: <br>
-<ul>
-  <li>Next.js</li>
-  <li>React router framework mode</li>
-  <li>NestJS</li>
-</ul>
-💬 DM me with any projects ideas or collabs, happy to work on projects.
+🌱 I’m currently learning about Fullstack web development.
+
+## 🏗️ Tech Stack
+![React](https://shields.io) 
+![FastAPI](https://shields.io)
+![Django](https://shields.io)
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-manzary-184b44353/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:omarmanzary@gmail.com) 
