@@ -3,7 +3,7 @@
 🌱 I’m currently learning about Fullstack web development.
 
 ## 🏗️ Tech Stack
-![React](https://shields.io) 
+![React](https://shields.io)
 ![FastAPI](https://shields.io)
 ![Django](https://shields.io)
 
