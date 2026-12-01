@@ -9,7 +9,7 @@
 
 ## 🎯 Web Frameworks I'm interested in learning in the future
 ![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-<img src="./images/react-router.svg" alt="React router" height="28" />
+<img src="./images/react-router.svg" alt="React router" height="14" />
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-manzary-184b44353/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:omarmanzary@gmail.com) 
