@@ -6,7 +6,7 @@
   <li>Fastapi</li>
   <li>React.js</li>
 </ul>
-<br> And am interested in learning: <br>
+And am interested in learning: <br>
 <ul>
   <li>Next.js</li>
   <li>React router framework mode</li>
