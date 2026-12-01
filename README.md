@@ -2,12 +2,12 @@
 
 🌱 I’m currently learning about Fullstack web development.
 
-## 🏗️ Tech Stack
+## 🏗️ Web Frameworks Stack
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
-## 🎯 Frameworks I'm interested in learning in the future
+## 🎯 Web Frameworks I'm interested in learning in the future
 ![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
 
