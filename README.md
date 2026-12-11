@@ -1,9 +1,9 @@
 # 💫 About Me:
 
 🌱 I’m currently exploring Fullstack web development.<br>
-📚 High school student.
-💬 DM me with any projects ideas or collaborations; happy to work on projects.
-📫 How to reach me: LinkedIn or email
+📚 High school student.<br>
+💬 DM me with any projects ideas or collaborations; happy to work on projects.<br>
+📫 How to reach me: LinkedIn or email<br>
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-manzary-184b44353/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:omarmanzary@gmail.com) 
